@@ -17,6 +17,8 @@ Key highlights:
 Status: Demo — fully functional UI using bundled sample data. AI features require
 an API key (optional).
 
+demo link url: nepalbankworkspace.netlify.app
+
 ## Quickstart
 
 1. Install dependencies:
