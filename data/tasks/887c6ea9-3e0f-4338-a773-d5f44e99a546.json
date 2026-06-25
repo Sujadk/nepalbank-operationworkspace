@@ -1,0 +1,31 @@
+{
+  "id": "887c6ea9-3e0f-4338-a773-d5f44e99a546",
+  "title": "Set up shared PDF generation component",
+  "description": "Create a reusable PDF rendering module used by the QR generator and invoice exports.",
+  "project": "Automation Core Team",
+  "assignee": "Alex Rivera",
+  "priority": "high",
+  "status": "ongoing",
+  "workflow_stage": "in_progress",
+  "deadline": "2026-06-10T00:00:00.000Z",
+  "notes": "",
+  "next_steps": [
+    {
+      "id": "1",
+      "text": "Choose PDF library",
+      "done": true
+    },
+    {
+      "id": "2",
+      "text": "Build template renderer",
+      "done": false
+    },
+    {
+      "id": "3",
+      "text": "Add unit tests",
+      "done": false
+    }
+  ],
+  "created_at": "2026-06-03T09:00:00.000Z",
+  "updated_at": "2026-06-03T09:00:00.000Z"
+}

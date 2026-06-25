@@ -1,0 +1,37 @@
+{
+  "id": "9be60e95-dd13-4412-a30d-e094729614a8",
+  "name": "Collections Reminder Sequence",
+  "description": "Sends a staged reminder sequence to overdue accounts with idempotency to avoid duplicates.",
+  "tools": [
+    "n8n",
+    "Gmail",
+    "Google Sheets"
+  ],
+  "isTemplate": false,
+  "tags": [
+    "collections",
+    "email"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Daily schedule",
+      "description": "Run every morning to find overdue accounts.",
+      "tool": "Schedule Trigger"
+    },
+    {
+      "step": 2,
+      "title": "Build reminder list",
+      "description": "Filter accounts past due with no reminder in 7 days.",
+      "tool": "Google Sheets",
+      "notes": "Use an idempotency key per account+stage."
+    },
+    {
+      "step": 3,
+      "title": "Send reminders",
+      "description": "Send the stage-appropriate email template.",
+      "tool": "Gmail"
+    }
+  ],
+  "created_at": "2026-05-29T09:00:00.000Z"
+}

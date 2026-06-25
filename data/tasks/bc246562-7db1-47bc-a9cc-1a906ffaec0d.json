@@ -1,0 +1,16 @@
+{
+  "id": "bc246562-7db1-47bc-a9cc-1a906ffaec0d",
+  "title": "Fix duplicate reminder race condition",
+  "description": "Action item from meeting: NepalBank Collections Automation — Retro",
+  "project": "NepalBank Collections Automation",
+  "assignee": "Alex Rivera",
+  "priority": "medium",
+  "status": "done",
+  "workflow_stage": "done",
+  "notes": "",
+  "next_steps": [],
+  "source_meeting_id": "cfd1417e-655e-450e-8d1c-cc5f2bf6b494",
+  "source_meeting_title": "NepalBank Collections Automation — Retro",
+  "created_at": "2026-05-29T21:00:00.000Z",
+  "updated_at": "2026-05-29T21:00:00.000Z"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "91cc8dd1-195d-438a-b9cf-c80ff7ee3d83",
+  "title": "AI Team — Monthly All-Hands",
+  "date": "2026-05-02",
+  "summary": "Company-wide update on AI adoption. Demoed the meeting capture and workflow assistant tools. Strong interest from operations in the debug console.",
+  "actionItems": [
+    {
+      "task": "Set up operations pilot for the workspace tools",
+      "assignee": "Priya Nair",
+      "status": "pending"
+    }
+  ],
+  "keyPoints": [
+    "Meeting capture saving ~3 hours/week per team",
+    "Operations wants access to the debug console",
+    "Roadmap review scheduled for next month"
+  ],
+  "decisions": [
+    "Open the workspace tools to the operations team in a pilot"
+  ],
+  "participants": [
+    "Priya Nair",
+    "Michael Chen",
+    "Jordan Lee",
+    "Alex Rivera",
+    "Sam Carter",
+    "David Kim"
+  ],
+  "project": "AI & Digital Banking Initiatives",
+  "generatedTaskIds": [
+    "c7b068f7-7cd2-4cf8-bd9d-5ec35c9f2429"
+  ],
+  "created_at": "2026-05-02T08:00:00.000Z",
+  "updated_at": "2026-05-02T08:00:00.000Z"
+}

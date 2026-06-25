@@ -1,0 +1,32 @@
+{
+  "id": "a2b23aca-da2f-4ec6-b433-510a8cec35b5",
+  "title": "NepalBank Business Onboarding — FAQ Coverage",
+  "date": "2026-04-30",
+  "summary": "Assessed RAG answer quality against the partner FAQ. Coverage is good for billing questions but weak on technical integration topics. Need more source docs indexed.",
+  "actionItems": [
+    {
+      "task": "Index API reference docs into knowledge base",
+      "assignee": "Ryan Park",
+      "status": "pending"
+    }
+  ],
+  "keyPoints": [
+    "Billing FAQ coverage strong",
+    "Integration questions often return no answer",
+    "Need API reference docs indexed"
+  ],
+  "decisions": [
+    "Index the API reference and changelog into the knowledge base"
+  ],
+  "participants": [
+    "Priya Nair",
+    "Jordan Lee",
+    "Ryan Park"
+  ],
+  "project": "NepalBank Business Onboarding",
+  "generatedTaskIds": [
+    "77640831-4552-4c59-8f4a-0b00062e96bb"
+  ],
+  "created_at": "2026-04-30T08:00:00.000Z",
+  "updated_at": "2026-04-30T08:00:00.000Z"
+}

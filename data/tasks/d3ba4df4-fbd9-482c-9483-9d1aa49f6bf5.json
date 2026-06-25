@@ -1,0 +1,14 @@
+{
+  "id": "d3ba4df4-fbd9-482c-9483-9d1aa49f6bf5",
+  "title": "Lead scoring feature store",
+  "description": "Stand up a small feature store for the lead scoring model inputs.",
+  "project": "NepalBank Lending Lead Scoring",
+  "assignee": "Nina Lopez",
+  "priority": "medium",
+  "status": "pending",
+  "workflow_stage": "approved",
+  "notes": "",
+  "next_steps": [],
+  "created_at": "2026-06-01T09:00:00.000Z",
+  "updated_at": "2026-06-01T09:00:00.000Z"
+}

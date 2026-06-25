@@ -1,0 +1,16 @@
+{
+  "id": "da86e603-a3a4-48a6-a0f0-f5a72caf9ea7",
+  "title": "Re-evaluate lead scoring model after dedup",
+  "description": "Action item from meeting: NepalBank Lending Lead Scoring — Model Review",
+  "project": "NepalBank Lending Lead Scoring",
+  "assignee": "Carlos Mendez",
+  "priority": "high",
+  "status": "pending",
+  "workflow_stage": "proposed",
+  "notes": "",
+  "next_steps": [],
+  "source_meeting_id": "9d5bc75e-a258-4143-8f9f-310e11466d35",
+  "source_meeting_title": "NepalBank Lending Lead Scoring — Model Review",
+  "created_at": "2026-05-30T15:00:00.000Z",
+  "updated_at": "2026-05-30T15:00:00.000Z"
+}

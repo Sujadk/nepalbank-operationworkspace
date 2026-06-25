@@ -1,0 +1,45 @@
+{
+  "id": "0c55a4fb-03e6-40a8-9a57-684dca293c70",
+  "name": "Invoice Validation & Routing",
+  "description": "Receives an invoice, extracts fields via OCR, validates against the PO, and routes for approval or flags exceptions.",
+  "tools": [
+    "n8n",
+    "OpenAI",
+    "Google Sheets",
+    "Gmail"
+  ],
+  "isTemplate": false,
+  "tags": [
+    "invoice",
+    "ocr",
+    "approval"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Trigger on new invoice",
+      "description": "Webhook receives invoice file from the intake form.",
+      "tool": "Webhook"
+    },
+    {
+      "step": 2,
+      "title": "Extract fields",
+      "description": "Run OCR + LLM extraction for vendor, total, date, PO number.",
+      "tool": "OpenAI",
+      "notes": "Set a confidence threshold."
+    },
+    {
+      "step": 3,
+      "title": "Validate against PO",
+      "description": "Look up the PO in the sheet and compare totals.",
+      "tool": "Google Sheets"
+    },
+    {
+      "step": 4,
+      "title": "Route",
+      "description": "If matched, send for approval; otherwise flag as exception.",
+      "tool": "Gmail"
+    }
+  ],
+  "created_at": "2026-05-29T15:00:00.000Z"
+}

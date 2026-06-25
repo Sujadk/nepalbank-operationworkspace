@@ -1,0 +1,34 @@
+{
+  "id": "0de815cb-88f1-4c55-ad29-45e82e081206",
+  "title": "NepalBank Everyday Mobile App — Kickoff",
+  "date": "2026-05-20",
+  "summary": "Kickoff for the self-service customer portal. Scoped the first milestone around account lookup and support ticket creation via governed API tools.",
+  "actionItems": [
+    {
+      "task": "Draft the governed API tool spec for account lookup",
+      "assignee": "Ryan Park",
+      "status": "pending"
+    },
+    {
+      "task": "Design portal information architecture",
+      "assignee": "Jordan Lee",
+      "status": "pending"
+    }
+  ],
+  "keyPoints": [
+    "Phase 1 scope: account lookup + ticket creation",
+    "Use governed API wrapper for all internal calls",
+    "Target a working prototype in 3 weeks"
+  ],
+  "decisions": [
+    "Adopt the governed API tool pattern for all portal data access"
+  ],
+  "participants": ["Michael Chen", "Jordan Lee", "Ryan Park"],
+  "project": "NepalBank Everyday Mobile App",
+  "generatedTaskIds": [
+    "ea5d3e12-6da1-4e44-8e76-15e54ad69307",
+    "203475f0-668f-40cd-9064-dbe45ad584eb"
+  ],
+  "created_at": "2026-05-20T08:00:00.000Z",
+  "updated_at": "2026-05-20T08:00:00.000Z"
+}

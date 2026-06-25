@@ -1,0 +1,22 @@
+{
+  "id": "17246dd7-8a16-44f3-8409-8be12f5b97f8",
+  "issue": "Duplicate collection reminders sent to some customers",
+  "context": "n8n workflow \"Collections Reminder Sequence\" occasionally sends two emails to the same account in one run.",
+  "rootCause": "A race condition: two scheduled executions overlapped because the previous run had not finished, and there was no idempotency key per account+stage.",
+  "solution": "Add an idempotency key (accountId + reminderStage + date) checked against a sent-log sheet before sending. Also enable \"only one execution at a time\" on the schedule trigger.",
+  "alternativeSolutions": [
+    "Use a queue with a unique constraint",
+    "Add a distributed lock around the send step"
+  ],
+  "preventionTips": [
+    "Always make outbound sends idempotent",
+    "Guard scheduled workflows against overlapping runs"
+  ],
+  "tags": [
+    "n8n",
+    "race-condition",
+    "email"
+  ],
+  "resolved": true,
+  "created_at": "2026-05-28T21:00:00.000Z"
+}

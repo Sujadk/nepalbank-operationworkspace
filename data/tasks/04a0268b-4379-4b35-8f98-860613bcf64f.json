@@ -1,0 +1,14 @@
+{
+  "id": "04a0268b-4379-4b35-8f98-860613bcf64f",
+  "title": "Knowledge base connector for docs",
+  "description": "Build a connector that indexes internal documentation into the knowledge base on a schedule.",
+  "project": "nepalbank Knowledge Base",
+  "assignee": "David Kim",
+  "priority": "medium",
+  "status": "pending",
+  "workflow_stage": "proposed",
+  "notes": "",
+  "next_steps": [],
+  "created_at": "2026-06-02T09:00:00.000Z",
+  "updated_at": "2026-06-02T09:00:00.000Z"
+}

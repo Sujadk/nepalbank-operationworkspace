@@ -1,0 +1,20 @@
+{
+  "id": "bce2a22a-c729-4b03-9e6d-bb05b4b7594f",
+  "issue": "Knowledge base returns no answer for integration questions",
+  "context": "RAG answers are good for billing but return \"no answer found\" for API integration questions.",
+  "rootCause": "The API reference and changelog were never indexed, so there are no relevant chunks to retrieve.",
+  "solution": "Index the API reference, changelog, and integration guides into the knowledge base and re-run the embedding job.",
+  "alternativeSolutions": [
+    "Add a fallback to web search for missing topics"
+  ],
+  "preventionTips": [
+    "Keep an indexing checklist for all doc sources"
+  ],
+  "tags": [
+    "rag",
+    "knowledge-base",
+    "indexing"
+  ],
+  "resolved": false,
+  "created_at": "2026-05-28T09:00:00.000Z"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "9d5bc75e-a258-4143-8f9f-310e11466d35",
+  "title": "NepalBank Lending Lead Scoring — Model Review",
+  "date": "2026-05-15",
+  "summary": "Reviewed the lead scoring model. Precision improved after adding engagement features, but recall on high-value leads needs work. Discussed data quality issues in the CRM export.",
+  "actionItems": [
+    {
+      "task": "Build CRM contact dedup step",
+      "assignee": "Nina Lopez",
+      "status": "pending"
+    },
+    {
+      "task": "Re-evaluate lead scoring model after dedup",
+      "assignee": "Carlos Mendez",
+      "status": "pending"
+    }
+  ],
+  "keyPoints": [
+    "Engagement features improved precision to 0.81",
+    "High-value lead recall still low at 0.62",
+    "CRM export has duplicate contact records"
+  ],
+  "decisions": [
+    "Add a dedup step before scoring",
+    "Re-run evaluation after dedup"
+  ],
+  "participants": ["Sam Carter", "Carlos Mendez", "Nina Lopez"],
+  "project": "NepalBank Lending Lead Scoring",
+  "generatedTaskIds": [
+    "596b70d6-575f-47f0-9b73-ff7b69f8edf3",
+    "da86e603-a3a4-48a6-a0f0-f5a72caf9ea7"
+  ],
+  "created_at": "2026-05-15T08:00:00.000Z",
+  "updated_at": "2026-05-15T08:00:00.000Z"
+}

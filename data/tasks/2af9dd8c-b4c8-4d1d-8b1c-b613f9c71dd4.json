@@ -1,0 +1,15 @@
+{
+  "id": "2af9dd8c-b4c8-4d1d-8b1c-b613f9c71dd4",
+  "title": "Portal account lookup API tool",
+  "description": "Implement the governed API tool for customer account lookup used by the portal.",
+  "project": "NepalBank Everyday Mobile App",
+  "assignee": "Ryan Park",
+  "priority": "high",
+  "status": "ongoing",
+  "workflow_stage": "in_progress",
+  "deadline": "2026-06-12T00:00:00.000Z",
+  "notes": "",
+  "next_steps": [],
+  "created_at": "2026-06-01T15:00:00.000Z",
+  "updated_at": "2026-06-01T15:00:00.000Z"
+}

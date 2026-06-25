@@ -1,0 +1,15 @@
+{
+  "id": "f25622ce-ed76-45e1-91a5-a459ac68d029",
+  "title": "Partner risk scorecard v1",
+  "description": "Define the scoring criteria and weights for the partner risk assessment.",
+  "project": "NepalBank Flex Loan Risk Scoring",
+  "assignee": "Sam Carter",
+  "priority": "high",
+  "status": "pending",
+  "workflow_stage": "approved",
+  "deadline": "2026-06-18T00:00:00.000Z",
+  "notes": "",
+  "next_steps": [],
+  "created_at": "2026-06-02T15:00:00.000Z",
+  "updated_at": "2026-06-02T15:00:00.000Z"
+}

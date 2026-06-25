@@ -1,0 +1,39 @@
+{
+  "id": "f4bb1da4-7cec-45b4-9c95-9b46331e5f6d",
+  "title": "Automation Core Team — Weekly Sync",
+  "date": "2026-05-28",
+  "summary": "Weekly alignment on active automation builds. Reviewed progress on invoice processing and the collections reminder flow. Agreed to prioritize NepalBank QR Payments for the upcoming demo.",
+  "actionItems": [
+    {
+      "task": "Prepare NepalBank QR Payments demo build",
+      "assignee": "Alex Rivera",
+      "status": "pending"
+    },
+    {
+      "task": "Deploy collections reminder flow to staging",
+      "assignee": "Sam Carter",
+      "status": "pending"
+    }
+  ],
+  "keyPoints": [
+    "Invoice processing OCR accuracy now at 94% on the validation set",
+    "Collections reminder flow ready for staging",
+    "Need a shared component library for PDF generation"
+  ],
+  "decisions": [
+    "Prioritize NepalBank QR Payments for the May demo",
+    "Move collections flow to staging this week"
+  ],
+  "participants": [
+    "Jordan Lee",
+    "Alex Rivera",
+    "Sam Carter"
+  ],
+  "project": "Automation Core Team",
+  "generatedTaskIds": [
+    "a561f9ef-ee79-433c-b904-788b427ec0f3",
+    "6442decd-9363-4cf0-b9b6-fe544ca95bec"
+  ],
+  "created_at": "2026-05-28T08:00:00.000Z",
+  "updated_at": "2026-05-28T08:00:00.000Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "5808581b-bb1a-43e8-b016-2052bfb8ef8a",
+  "title": "Invoice OCR accuracy tuning",
+  "description": "Improve field extraction accuracy on scanned invoices, especially totals and dates.",
+  "project": "NepalBank Business Invoicing",
+  "assignee": "Alex Rivera",
+  "priority": "urgent",
+  "status": "ongoing",
+  "workflow_stage": "in_progress",
+  "deadline": "2026-06-06T00:00:00.000Z",
+  "notes": "",
+  "next_steps": [],
+  "ai_suggestions": {
+    "steps": [
+      "Collect a labeled set of 200 problem invoices",
+      "Add a pre-processing deskew + denoise step",
+      "Fine-tune field prompts for totals and dates",
+      "Add a confidence threshold with human review fallback"
+    ],
+    "tools": ["OpenAI", "Tesseract", "n8n", "Google Sheets"],
+    "blockers": [
+      "Need labeled invoice dataset",
+      "Privacy review for sample invoices"
+    ],
+    "quick_wins": ["Add deskew step", "Log low-confidence extractions"],
+    "complexity": "medium"
+  },
+  "created_at": "2026-06-03T03:00:00.000Z",
+  "updated_at": "2026-06-03T03:00:00.000Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "cfd1417e-655e-450e-8d1c-cc5f2bf6b494",
+  "title": "NepalBank Collections Automation — Retro",
+  "date": "2026-04-18",
+  "summary": "Retrospective after the first reminder batch. Open rate good, but a few customers received duplicate reminders due to a race condition. Logged a bug for the debug console.",
+  "actionItems": [
+    {
+      "task": "Fix duplicate reminder race condition",
+      "assignee": "Alex Rivera",
+      "status": "done"
+    }
+  ],
+  "keyPoints": [
+    "Reminder open rate at 41%",
+    "Duplicate reminders for ~2% of customers"
+  ],
+  "decisions": [
+    "Add idempotency key to reminder sends"
+  ],
+  "participants": [
+    "Alex Rivera",
+    "Sara Ali"
+  ],
+  "project": "NepalBank Collections Automation",
+  "generatedTaskIds": [
+    "bc246562-7db1-47bc-a9cc-1a906ffaec0d"
+  ],
+  "created_at": "2026-04-18T08:00:00.000Z",
+  "updated_at": "2026-04-18T08:00:00.000Z"
+}

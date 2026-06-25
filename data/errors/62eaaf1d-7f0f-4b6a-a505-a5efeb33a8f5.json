@@ -1,0 +1,22 @@
+{
+  "id": "62eaaf1d-7f0f-4b6a-a505-a5efeb33a8f5",
+  "issue": "OCR returns empty totals on rotated invoice scans",
+  "context": "Some scanned invoices are slightly rotated and the total field comes back empty from extraction.",
+  "rootCause": "The OCR step is sensitive to skew; rotated images degrade text recognition for the numeric total region.",
+  "solution": "Add a deskew + denoise pre-processing step before OCR, and add a confidence threshold that routes low-confidence extractions to manual review.",
+  "alternativeSolutions": [
+    "Switch to a layout-aware document model",
+    "Crop to the totals region before OCR"
+  ],
+  "preventionTips": [
+    "Pre-process scans before extraction",
+    "Log and review low-confidence fields"
+  ],
+  "tags": [
+    "ocr",
+    "invoice",
+    "preprocessing"
+  ],
+  "resolved": false,
+  "created_at": "2026-05-28T15:00:00.000Z"
+}

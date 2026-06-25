@@ -1,0 +1,35 @@
+{
+  "id": "d474d7bc-0c9d-47fd-9f36-28686318ba24",
+  "name": "Meeting Notes → Tasks",
+  "description": "Takes a meeting transcript, extracts action items, and creates tasks assigned to the right people.",
+  "tools": [
+    "OpenAI",
+    "Webhook"
+  ],
+  "isTemplate": true,
+  "tags": [
+    "meetings",
+    "productivity"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Receive transcript",
+      "description": "Accept a pasted or uploaded transcript.",
+      "tool": "Webhook"
+    },
+    {
+      "step": 2,
+      "title": "Extract structure",
+      "description": "LLM returns summary, key points, decisions, and action items.",
+      "tool": "OpenAI"
+    },
+    {
+      "step": 3,
+      "title": "Create tasks",
+      "description": "Create one task per action item, linked to the meeting.",
+      "tool": "REST API"
+    }
+  ],
+  "created_at": "2026-05-29T03:00:00.000Z"
+}

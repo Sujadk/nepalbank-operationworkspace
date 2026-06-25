@@ -1,0 +1,14 @@
+{
+  "id": "9c626f04-e30b-4892-b2a1-5feebda897f7",
+  "title": "Weekly metrics dashboard",
+  "description": "Build a simple dashboard summarizing automation run volumes and success rates.",
+  "project": "Automation Core Team",
+  "assignee": "Jordan Lee",
+  "priority": "low",
+  "status": "pending",
+  "workflow_stage": "proposed",
+  "notes": "",
+  "next_steps": [],
+  "created_at": "2026-06-01T03:00:00.000Z",
+  "updated_at": "2026-06-01T03:00:00.000Z"
+}
